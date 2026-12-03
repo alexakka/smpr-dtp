@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#0a5c8f"
+backgroundColor = "#e5e8e6"
+secondaryBackgroundColor = "#d5dad7"
+textColor = "#1e2a33"
+borderColor = "#b4bcb8"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#34414d"
+secondaryBackgroundColor = "#43525f"
+textColor = "#f1f4f1"
+primaryColor = "#f2c230"
+borderColor = "#566676"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
